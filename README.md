@@ -1,29 +1,29 @@
-I'd keep the GitHub README approachable and focused on introducing the game, with the complete rules and printable play sheet provided separately. I've used placeholder filenames for the links.
-
-# HOTCHAH!
+# HOTCHAH!™
 
 *A dice game by Jade Rigby*
 
 **Five dice. Three Hot Shots. Two phases. One winner.**
 
-Hotchah is a print-and-play dice game that combines familiar dice combinations with strategic dice manipulation, resource management, and a two-phase scoring system.
+Welcome to the official Hotchah™ repository. Here you'll find the printable play sheet, complete rules, quick reference, and optional game mods. The repository also serves as a place for players to share feedback and discuss their experiences with the game.
+
+Hotchah™ is a print-and-play dice game that combines familiar dice combinations with strategic dice manipulation, resource management, and a two-phase scoring system.
 
 Every round presents new decisions. When should you establish your Hot Box? Should you spend a Hot Shot to secure a Full Run, or save it for a potentially higher-scoring combination in Phase 2?
 
-A single nudge can change everything.
+**A single nudge can change everything.**
 
 ## What You'll Need
 
 - Five standard six-sided dice
-- A printed Hotchah play sheet for each player
+- A printed Hotchah™ play sheet for each player
 - A pencil for each player
 
 ## Get Playing
 
-- Printable Hotchah Play Sheet
+- Printable Hotchah™ Play Sheet
 - Quick Reference and Complete Rules
 
-## What Makes Hotchah Different?
+## What Makes Hotchah™ Different?
 
 - **Two-phase gameplay** — Complete your matching dice categories before moving on to dice combinations.
 - **Hot Box** — Establish your own dice-nudging ceiling each round.
@@ -43,7 +43,7 @@ The Hotski rules are included in the complete rules of play.
 
 ## Playtesting & Feedback
 
-Hotchah is currently open for independent playtesting.
+Hotchah™ is currently open for independent playtesting.
 
 Feedback is welcome, particularly regarding:
 
@@ -53,17 +53,35 @@ Feedback is welcome, particularly regarding:
 - Hot Shot usage
 - The optional Hotski mod
 - Clarity of the rules
+- Overall enjoyment
 
-Share your experiences, suggestions, and questions through this repository.
+### How to Submit Feedback
+
+Open the **Issues** tab at the top of this GitHub repository and select **New issue**.
+
+When sharing your playtesting experience, consider including:
+
+- Number of players
+- Number of games played
+- Whether you played with the standard or Hotski rules
+- What you enjoyed
+- Anything you found confusing or frustrating
+- Suggestions for improvement
+
+You don't need to provide a formal playtest report. Casual observations, questions, and general impressions are equally welcome.
 
 ## About
 
-Hotchah was designed to bring people together around a table through an accessible dice game with meaningful strategic choices.
+Hotchah™ was designed to bring people together around a table through an accessible dice game with meaningful strategic choices.
 
 No specialized equipment. No complicated setup. Just grab five dice, print a play sheet, and play.
 
-**HOTCHAH!**
+## Copyright & Permissions
 
 © 2026 Jade Rigby. All rights reserved.
 
-Add a clear repository introductionExplain how to submit feedback
+Hotchah™ and HOTCHAH!™ are trademarks of Jade Rigby.
+
+Permission is granted to download and print the game materials for personal, non-commercial play. Commercial reproduction, sale, or distribution of the game materials requires prior written permission.
+
+**HOTCHAH!™**
